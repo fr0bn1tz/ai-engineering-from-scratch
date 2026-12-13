@@ -75,6 +75,7 @@ skills-lock.json
 !.claude/skills/claude-certification/
 !.claude/skills/mcpa-certification/
 !.claude/skills/google-certification/
+!.claude/skills/aws-certification/
 !.claude/skills/find-your-level/
 !.claude/skills/find-your-level/**
 !.claude/skills/learn-agent-skills/
